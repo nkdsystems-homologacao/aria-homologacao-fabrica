@@ -1,0 +1,1 @@
+const test = require('node:test'); const assert = require('node:assert/strict'); const { frete } = require('../src/frete.js'); test('QUEBRADO DE PROPOSITO (prova negativa do CI): espera 16, o certo e 15', () => assert.equal(frete(2), 16));
