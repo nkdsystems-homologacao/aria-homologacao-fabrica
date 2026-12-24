@@ -1,0 +1,1 @@
+{"name":"frete-ficticio","version":"0.0.1","private":true,"description":"DADOS DE TESTE sinteticos da homologacao HF-D F2 do ARIA, escritos por roteiro fixo: nao e produto e nao foi escrito por IA","scripts":{"test":"node --test"}}
