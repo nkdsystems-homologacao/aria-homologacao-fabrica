@@ -1,0 +1,1 @@
+const test = require('node:test'); const assert = require('node:assert/strict'); const { frete } = require('../src/frete.js'); test('frete de 2 kg custa 15', () => assert.equal(frete(2), 15)); test('peso zero e recusado', () => assert.throws(() => frete(0), RangeError));
